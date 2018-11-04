@@ -21,11 +21,11 @@ Ctrl + C in the terminal will stop the bot
 
 # Français
 
-## 1. Installez node.js:
+## 1. Installez node.js :
 - [Site de Node.js](https://nodejs.org/fr/)
 - [Comment installer ?](https://nodejs.org/fr/download/package-manager/)
 
-## 2. Télécharger les librairies supplémentaire
+## 2. Télécharger les librairies supplémentaires :
 
 - Clonez le repo ou téléchargez le depuis GitHub
 - Exécutez `npm i` dans votre terminal dans le dossier cloné (extrait de l'archive si téléchargé depuis GitHub)
