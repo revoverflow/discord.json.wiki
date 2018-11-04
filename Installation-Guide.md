@@ -1,3 +1,5 @@
+# English
+
 ## 1. Install node.js:
 - [Node.js website](https://nodejs.org/en/)
 - [How to install ?](https://nodejs.org/en/download/package-manager/)
@@ -11,3 +13,7 @@
 
 - Edit bot.json
 - Run `node ./index.js`
+
+# Français
+
+
