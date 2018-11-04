@@ -1,6 +1,6 @@
 # 1. Install node.js:
-[Node.js website](https://nodejs.org/en/)
-[How to install ?](https://nodejs.org/en/download/package-manager/)
+- [Node.js website](https://nodejs.org/en/)
+- [How to install ?](https://nodejs.org/en/download/package-manager/)
 
 # 2. Downloading libraries
 
