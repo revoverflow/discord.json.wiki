@@ -12,8 +12,24 @@
 ## 3. Start the bot !
 
 - Edit bot.json
-- Run `node ./index.js`
+- Run `node ./index.js` to start the bot !
 
 # Français
 
+## 1. Installez node.js:
+- [Site de Node.js](https://nodejs.org/fr/)
+- [Comment installer ?](https://nodejs.org/fr/download/package-manager/)
 
+## 2. Télécharger les librairies supplémentaire
+
+- Clonez le repo ou téléchargez le depuis GitHub
+- Exécutez `npm i` dans votre terminal dans le dossier cloné (extrait de l'archive si téléchargé depuis GitHub)
+
+## 3. Démmarez le bot !
+
+- Modifiez le fichier bot.json
+- Exécutez `node ./index.js` dans votre terminal afin de démarrer le bot !
+
+## + How to stop ?
+
+Ctrl + C in the terminal will stop the bot
