@@ -14,6 +14,11 @@
 - Edit bot.json
 - Run `node ./index.js` to start the bot !
 
+## + How to stop ?
+
+Ctrl + C in the terminal will stop the bot
+
+
 # Français
 
 ## 1. Installez node.js:
@@ -30,6 +35,6 @@
 - Modifiez le fichier bot.json
 - Exécutez `node ./index.js` dans votre terminal afin de démarrer le bot !
 
-## + How to stop ?
+## + Comment stopper le bot ?
 
-Ctrl + C in the terminal will stop the bot
+Ctrl + C dans votre terminal stoppera le bot !
